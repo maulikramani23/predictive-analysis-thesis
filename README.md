@@ -93,7 +93,7 @@ By designing a structured SQL-based data infrastructure and integrating models s
 ## 📫 Contact
 
 - 📧 Email: maulik.ramani23@gmail.com  
-- 🔗 LinkedIn: [linkedin.com/in/yourusername](https://www.linkedin.com/in/maulik-ramani/)  
+- 🔗 LinkedIn: https://www.linkedin.com/in/maulik-ramani/  
 - 🏙️ Location: Siegen, Germany
 
 ---
